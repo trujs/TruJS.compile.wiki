@@ -6,7 +6,7 @@
         * [files](./)
         * [javascript](./)
         * [module](./)
-        * [routing](./)
+        * [routing](/trujs/TruJS.simpleViewSystem/wiki/routing)
         * [view](./)
         * [test](./)
     * [Extending](./)
